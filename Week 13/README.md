@@ -2,4 +2,4 @@
 
 ## Completed by: Vivi Musser (Solo)
 ## Video link: TBA
-## Tasks completed: TBA
+## Tasks completed: Stop enemies from spawning when you enter something
